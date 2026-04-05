@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CUDA Image Processing Results</title>
+  <style>
+    body { font-family: monospace; background: #111; color: #eee; padding: 2rem; }
+    h1 { color: #7cf }
+    table { border-collapse: collapse; }
+    td, th { padding: 6px 16px; border: 1px solid #444; }
+    th { background: #222; color: #7cf; }
+    .good { color: #7fc; }
+  </style>
+</head>
+<body>
+<h1>CUDA NPP Batch Image Processing — Run Report</h1>
+<table>
+<tr><th>Metric</th><th>Value</th></tr>
+<tr><td>Images processed</td><td class="good">500</td></tr>
+<tr><td>Image resolution</td><td>256×256 px</td></tr>
+<tr><td>GPU time avg</td><td>2.315 ms</td></tr>
+<tr><td>GPU time min / max</td><td>1.358 / 3.572 ms</td></tr>
+<tr><td>Total GPU time</td><td>1.16 s</td></tr>
+<tr><td>Throughput</td><td class="good">432.0 images/sec</td></tr>
+<tr><td>Pixel throughput</td><td>28.3 MP/s</td></tr>
+</table>
+<h2>Pipeline</h2>
+<ol>
+  <li>Gaussian blur (5×5, NPP)</li>
+  <li>Sobel edge detection (H + V, NPP)</li>
+  <li>Histogram equalization (custom CUDA kernel)</li>
+  <li>Contrast stretching (NPP)</li>
+</ol>
+<p>See <code>results/processing_log.csv</code> for per-image timings.</p>
+</body>
+</html>

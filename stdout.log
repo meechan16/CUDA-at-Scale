@@ -1,0 +1,22 @@
+GPU: NVIDIA Tesla T4  (SM 7.5, 40 SMs, 15360 MB)
+
+Found 500 images in data/input
+
+  Processed 1/500: synth_0000.png
+  Processed 50/500: synth_0049.png
+  Processed 100/500: synth_0099.png
+  Processed 150/500: synth_0149.png
+  Processed 200/500: synth_0199.png
+  Processed 250/500: synth_0249.png
+  Processed 300/500: synth_0299.png
+  Processed 350/500: synth_0349.png
+  Processed 400/500: synth_0399.png
+  Processed 450/500: synth_0449.png
+  Processed 500/500: synth_0499.png
+
+══ Summary ══════════════════════════════════
+  Images processed  : 500
+  Wall-clock time   : 1157.3 ms
+  Avg per image     : 2.315 ms
+  Log file          : results/processing_log.csv
+═════════════════════════════════════════════
